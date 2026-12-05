@@ -71,6 +71,11 @@ header.hero img{width:min(420px,80%);height:auto}
 .metals{padding:96px 0;border-top:1px solid var(--line)}
 .metals .intro{color:var(--soft);margin:-12px 0 44px;font-size:15px;max-width:760px}
 .mt-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:56px}
+.mt-gal{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:0 0 32px}
+.mt-gal figure{margin:0}
+.mt-gal img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;border:1px solid var(--line)}
+.mt-gal figcaption{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);margin-top:10px}
+@media (max-width:620px){.mt-gal{grid-template-columns:1fr}}
 .mt-card{border:1px solid var(--line);padding:28px 26px;display:flex;flex-direction:column;gap:10px}
 .mt-card h3{font-size:18px;font-weight:600}
 .mt-pur{font-size:13px;font-weight:600;letter-spacing:.06em;color:var(--gold)}
@@ -331,6 +336,11 @@ body{line-height:1.85}
     <div class="kick">מתכות לא ברזליות ומתכות אדמה נדירות</div>
     <h2>מתכות בטוהר גבוה, באישור לכל אצווה</h2>
     <p class="intro">לצד האנרגיה, Damir International מספקת לרוכשים תעשייתיים מתכות לא ברזליות ומתכות אדמה נדירות בטוהר גבוה ובטוהר גבוה במיוחד, ממפיקים מאושרים בקזחסטן ובדרום אפריקה.</p>
+    <div class="mt-gal">
+      <figure><img src="../img/metal-neodymium.webp" alt="מטילי מתכת ניאודימיום" width="800" height="600" loading="lazy"><figcaption>מטילי מתכת ניאודימיום</figcaption></figure>
+      <figure><img src="../img/metal-dysprosium.webp" alt="מתכת דיספרוזיום" width="800" height="600" loading="lazy"><figcaption>מתכת דיספרוזיום</figcaption></figure>
+      <figure><img src="../img/metal-yttria-zirconia.webp" alt="זירקוניה מיוצבת באיטריה" width="800" height="600" loading="lazy"><figcaption>זירקוניה מיוצבת באיטריה</figcaption></figure>
+    </div>
     <div class="mt-grid">
       <div class="mt-card"><h3>נחושת</h3><div class="mt-pur">99.997% עד 99.9999%</div><div class="mt-form">מטילים, מוטות, רצועות ואבקה עדינה במיוחד</div><div class="mt-app">מיקרו-אלקטרוניקה · מוליכים למחצה · ציפויים · סגסוגות</div></div>
       <div class="mt-card"><h3>אלומיניום</h3><div class="mt-pur">99.996% עד 99.9999%</div><div class="mt-form">מטילים בטוהר גבוה</div><div class="mt-app">אלקטרוניקה · מטלורגיה · רכיבים מדויקים</div></div>

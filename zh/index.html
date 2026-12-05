@@ -75,6 +75,11 @@ header.hero img{width:min(420px,80%);height:auto}
 .metals{padding:96px 0;border-top:1px solid var(--line)}
 .metals .intro{color:var(--soft);margin:-12px 0 44px;font-size:15px;max-width:760px}
 .mt-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:56px}
+.mt-gal{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:0 0 32px}
+.mt-gal figure{margin:0}
+.mt-gal img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;border:1px solid var(--line)}
+.mt-gal figcaption{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);margin-top:10px}
+@media (max-width:620px){.mt-gal{grid-template-columns:1fr}}
 .mt-card{border:1px solid var(--line);padding:28px 26px;display:flex;flex-direction:column;gap:10px}
 .mt-card h3{font-size:18px;font-weight:600}
 .mt-pur{font-size:13px;font-weight:600;letter-spacing:.06em;color:var(--gold)}
@@ -335,6 +340,11 @@ body{line-height:1.8}
     <div class="kick">有色金属与稀土金属</div>
     <h2>高纯金属，逐批认证</h2>
     <p class="intro">除能源外，Damir International 还向工业买家供应高纯及超高纯有色金属与稀土金属，货源来自哈萨克斯坦和南非的认证生产商。</p>
+    <div class="mt-gal">
+      <figure><img src="../img/metal-neodymium.webp" alt="金属钕锭" width="800" height="600" loading="lazy"><figcaption>金属钕锭</figcaption></figure>
+      <figure><img src="../img/metal-dysprosium.webp" alt="金属镝" width="800" height="600" loading="lazy"><figcaption>金属镝</figcaption></figure>
+      <figure><img src="../img/metal-yttria-zirconia.webp" alt="氧化钇稳定氧化锆" width="800" height="600" loading="lazy"><figcaption>氧化钇稳定氧化锆</figcaption></figure>
+    </div>
     <div class="mt-grid">
       <div class="mt-card"><h3>铜</h3><div class="mt-pur">99.997% 至 99.9999%</div><div class="mt-form">铜锭、铜棒、铜带及超细铜粉</div><div class="mt-app">微电子 · 半导体 · 涂层 · 合金</div></div>
       <div class="mt-card"><h3>铝</h3><div class="mt-pur">99.996% 至 99.9999%</div><div class="mt-form">高纯铝锭</div><div class="mt-app">电子 · 冶金 · 精密部件</div></div>

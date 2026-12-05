@@ -75,6 +75,11 @@ header.hero img{width:min(420px,80%);height:auto}
 .metals{padding:96px 0;border-top:1px solid var(--line)}
 .metals .intro{color:var(--soft);margin:-12px 0 44px;font-size:15px;max-width:760px}
 .mt-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:56px}
+.mt-gal{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:0 0 32px}
+.mt-gal figure{margin:0}
+.mt-gal img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;border:1px solid var(--line)}
+.mt-gal figcaption{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);margin-top:10px}
+@media (max-width:620px){.mt-gal{grid-template-columns:1fr}}
 .mt-card{border:1px solid var(--line);padding:28px 26px;display:flex;flex-direction:column;gap:10px}
 .mt-card h3{font-size:18px;font-weight:600}
 .mt-pur{font-size:13px;font-weight:600;letter-spacing:.06em;color:var(--gold)}
@@ -341,6 +346,11 @@ body{line-height:1.9}
     <div class="kick">المعادن غير الحديدية والأرضية النادرة</div>
     <h2>معادن عالية النقاوة، معتمدة دفعةً بدفعة</h2>
     <p class="intro">إلى جانب الطاقة، تورّد Damir International للمشترين الصناعيين معادن غير حديدية ومعادن أرضية نادرة عالية وفائقة النقاوة، مصدرها منتجون معتمدون في كازاخستان وجنوب أفريقيا.</p>
+    <div class="mt-gal">
+      <figure><img src="../img/metal-neodymium.webp" alt="سبائك معدن النيوديميوم" width="800" height="600" loading="lazy"><figcaption>سبائك معدن النيوديميوم</figcaption></figure>
+      <figure><img src="../img/metal-dysprosium.webp" alt="معدن الديسبروسيوم" width="800" height="600" loading="lazy"><figcaption>معدن الديسبروسيوم</figcaption></figure>
+      <figure><img src="../img/metal-yttria-zirconia.webp" alt="الزركونيا المثبتة بالإيتريا" width="800" height="600" loading="lazy"><figcaption>الزركونيا المثبتة بالإيتريا</figcaption></figure>
+    </div>
     <div class="mt-grid">
       <div class="mt-card"><h3>النحاس</h3><div class="mt-pur">من 99.997% إلى 99.9999%</div><div class="mt-form">سبائك وقضبان وشرائط ومسحوق فائق النعومة</div><div class="mt-app">الإلكترونيات الدقيقة · أشباه الموصلات · الطلاءات · السبائك</div></div>
       <div class="mt-card"><h3>الألومنيوم</h3><div class="mt-pur">من 99.996% إلى 99.9999%</div><div class="mt-form">سبائك عالية النقاوة</div><div class="mt-app">الإلكترونيات · التعدين · المكوّنات الدقيقة</div></div>
